@@ -81,4 +81,18 @@
     <string name="screenrecord_hevc_switch_label">ترميز HEVC</string>
     <string name="screenrecord_hevc_switch_summary">استخدام مرمّز HEVC الأكثر كفاءة</string>
 
+    <string name="accessibility_battery_level_bypass_charging">تجاوز الشحن نشط، <xliff:g id="percentage" example="80">%d</xliff:g> بالمئة.</string>
+    <string name="keyguard_plugged_in_bypass_charging">تجاوز الشحن نشط • <xliff:g id="percentage" example="80%">%s</xliff:g></string>
+    <string name="quick_settings_bypass_charging_label">تجاوز الشحن</string>
+    <string name="quick_settings_bypass_charging_active">نشط</string>
+    <string name="quick_settings_bypass_charging_waiting">وصّل الشاحن</string>
+    <string name="quick_settings_bypass_charging_off">متوقف</string>
+    <string name="status_bar_combine_signal_icons_title">دمج أيقونات الشبكة</string>
+    <string name="status_bar_combine_signal_icons_summary">دمج شريحتي الشبكة في أيقونة واحدة بنقاط سفلية</string>
+    <string name="status_bar_combine_themed_stacked_title">دمج أيقونات الثيم عمودياً</string>
+    <string name="status_bar_combine_themed_stacked_summary">وضع أيقونة الثيم فوق النقاط بدلاً من عرضهما بجانب بعضهما</string>
+    <string name="status_bar_classic_icons_title">أيقونات شريط الحالة الكلاسيكية</string>
+    <string name="status_bar_classic_icons_summary">عرض أيقونات Wi-Fi والشبكة والبطارية بالشكل الكلاسيكي المملوء</string>
+    <string name="tuner_restart_systemui_dialog_title">إعادة تشغيل واجهة النظام؟</string>
+    <string name="tuner_restart_systemui_dialog_message">يلزم إعادة تشغيل واجهة النظام (SystemUI) لتطبيق هذا التغيير. هل تريد المتابعة؟</string>
 </resources>
